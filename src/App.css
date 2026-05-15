@@ -1,0 +1,66 @@
+.navbar {
+  display: flex;
+  margin: 20px auto;
+  background-color: black;
+
+}
+.navbar a {
+  padding: 20px;
+  color:white;
+}
+
+button {
+  padding: 10px;
+  background-color: black;
+  color: white;
+  border: none;
+  cursor: pointer;
+  width : 100px;
+  margin : 32px auto;
+}
+
+a.bgwhite {
+  background-color: rgb(8, 169, 201);
+  color: black;
+}
+
+.dashboard {
+  display: flex;
+  flex-direction: row;
+}
+.sidebar {
+  width: 25%;
+  background-color: black;
+  display: inline-block;
+  padding: 20px;
+  height: 50vh;
+  cursor: pointer;
+}
+
+.sidebar a {
+  color: white;
+  display: block;
+  margin-bottom: 10px;
+}
+
+.main {
+  padding: 2.5%;
+  width: 70%;
+  display: inline-block;
+}
+
+button.bg-green {
+  background-color: green;
+  color: white;
+}
+
+button.bg-red {
+  background-color: red;
+  color: white;
+}
+.login button {
+  display:block;
+  margin: 20px auto;
+  width: 150px;
+  height:50px;
+}
